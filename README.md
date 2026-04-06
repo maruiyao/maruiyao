@@ -25,7 +25,7 @@
 
 ### 📊 GitHub 统计
 
-![Your Stats](https://github-readme-stats.vercel.app/api?username=你的用户名&show_icons=true&theme=transparent)
+![Your Stats](https://github-readme-stats.vercel.app/api?username=Maruiyao&show_icons=true&theme=transparent)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=你的用户名&layout=compact&theme=transparent)
 
 ---
