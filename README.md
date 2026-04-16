@@ -38,18 +38,12 @@
 * **新加坡国立大学 (NUS)** | 理学硕士 · 人工智能 (AI for Science) | *2025 - 2027 (预计)*
 * **南开大学 (NKU)** | 工学学士 · 物联网工程 | *2021 - 2025*
 
----
-
-### 💼 实习经历
-
-* **中科院自动化所** | C++ Qt 开发实习生 | *2024.06 - 2024.09*
-    * 基于 FFmpeg 开发 Tacview 项目的多路视频播放器模块，实现音视频同步与窗口调度。
 
 ---
 
 ### 📫 联系我
 
-* **Email**: [2111445@mail.nankai.edu.cn](mailto:2111445@mail.nankai.edu.cn) / [maruiyao_@outlook.com](mailto:maruiyao_@outlook.com)
+* **Email**:[maruiyao_@outlook.com](mailto:maruiyao_@outlook.com)
 * **WeChat**: M2004M_
 * **Location**: 新加坡 / 北京
 
